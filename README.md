@@ -26,6 +26,11 @@ Windows time-zone identifiers emitted by Outlook.
 The banner appears only for messages whose calendar data contains a Microsoft Teams
 link or label. Existing messages may need to be reopened after installation.
 
+## Compatibility
+
+- Requires Thunderbird 128.0 or newer.
+- Tested successfully with Thunderbird 153.9.0 on Windows.
+
 ## Build
 
 From PowerShell in this directory:
