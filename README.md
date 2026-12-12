@@ -15,6 +15,10 @@ changed.
 After downloading, follow the installation steps below. The download and all processing
 remain local to your computer.
 
+## Screenshot
+
+![Teams-Time displaying a sanitized Microsoft Teams invitation](assets/teams-time-sanitized-screenshot-v2.png)
+
 ## Why this is safer than rewriting the invitation
 
 Teams and Outlook invitation HTML varies between versions and organizations. The
