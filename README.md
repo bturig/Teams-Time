@@ -8,6 +8,13 @@ above the email. The banner also lists the organizer and invited attendees, incl
 their response status when supplied by the invitation. The original message is never
 changed.
 
+## Download
+
+### [Download Teams-Time.xpi](https://github.com/bturig/Teams-Time/releases/latest/download/Teams-Time.xpi)
+
+After downloading, follow the installation steps below. The download and all processing
+remain local to your computer.
+
 ## Why this is safer than rewriting the invitation
 
 Teams and Outlook invitation HTML varies between versions and organizations. The
@@ -18,7 +25,7 @@ Windows time-zone identifiers emitted by Outlook.
 
 ## Install
 
-1. Build `Teams-Time.xpi` (see below).
+1. Download `Teams-Time.xpi` using the link above, or build it from source (see below).
 2. In Thunderbird, open **Add-ons and Themes**.
 3. Choose the gear menu, then **Install Add-on From File…**.
 4. Select the XPI and approve its read-message permission.
