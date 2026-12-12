@@ -1,0 +1,49 @@
+#teams-invite-local-time {
+  box-sizing: border-box;
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border: 1px solid #5b5fc7;
+  border-left: 5px solid #5b5fc7;
+  border-radius: 6px;
+  background: light-dark(#f5f5ff, #252540);
+  color: light-dark(#1f1f1f, #f7f7fb);
+  font: message-box;
+}
+
+#teams-invite-local-time .teams-time-heading {
+  margin-bottom: 4px;
+  color: light-dark(#464775, #c7c8ff);
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+#teams-invite-local-time .teams-time-value {
+  font-size: 1.15em;
+  font-weight: 700;
+}
+
+#teams-invite-local-time .teams-time-zone {
+  margin-top: 3px;
+  color: light-dark(#555, #ccc);
+  font-size: 0.85em;
+}
+
+#teams-invite-local-time .teams-people {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid light-dark(#d5d5e8, #4b4b68);
+  font-size: 0.9em;
+}
+
+#teams-invite-local-time .teams-person-label {
+  font-weight: 600;
+}
+
+#teams-invite-local-time .teams-attendees {
+  margin-top: 5px;
+}
+
+#teams-invite-local-time .teams-attendees ul {
+  margin: 3px 0 0;
+  padding-left: 22px;
+}

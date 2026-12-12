@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "Teams-Time",
+  "version": "0.2.0",
+  "description": "Shows Microsoft Teams meeting invitations in your computer's local time.",
+  "author": "myBigDogSoftware",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "teams-invite-local-time@mybigdogsoftware.local",
+      "strict_min_version": "128.0"
+    }
+  },
+  "background": {
+    "scripts": [
+      "lib/calendar.js",
+      "background.js"
+    ]
+  },
+  "permissions": [
+    "messagesRead",
+    "messagesModify"
+  ]
+}
